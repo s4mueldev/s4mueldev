@@ -21,6 +21,37 @@
 
 ## 🚀 Tecnologias e ferramentas
 
+---
+
+## 📚 Atualmente estudando
+
+- Lógica de programação
+- JavaScript
+- Desenvolvimento Web
+- Git e GitHub
+- Análise e Desenvolvimento de Sistemas
+
+## 🎯 Objetivos
+
+---
+
+## 💻 Meus projetos
+
+### 🧮 Calculadora
+
+Calculadora desenvolvida com HTML, CSS e JavaScript, com operações matemáticas e histórico de cálculos.
+
+### 🌐 Portfólio pessoal
+
+Projeto desenvolvido para apresentar minha trajetória, meus conhecimentos e meus projetos na área de tecnologia.
+
+
+- Desenvolver projetos práticos.
+- Aprimorar minhas habilidades em programação.
+- Aprender novas tecnologias.
+- Conquistar minha primeira oportunidade na área de TI.
+
+
 <p align="left">
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
