@@ -39,7 +39,16 @@
 
 ### 🧮 Calculadora
 
-Calculadora desenvolvida com HTML, CSS e JavaScript, com operações matemáticas e histórico de cálculos.
+Calculadora desenvolvida com HTML, CSS e JavaScript.
+
+- Operações matemáticas.
+- Histórico das operações.
+- Suporte ao teclado.
+- Interface responsiva.
+
+🔗 [Acessar projeto online](https://s4mueldev.github.io/calculadora/)
+
+📂 [Ver código-fonte](https://github.com/s4mueldev/calculadora)
 
 ### 🌐 Portfólio pessoal
 
