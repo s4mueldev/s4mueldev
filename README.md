@@ -1,78 +1,48 @@
+# Olá! Eu sou o Tiago Samuel 👋
 
-<h1 align="center">Olá! 👋 Eu sou Samuel</h1>
+### 💻 Desenvolvedor Web em formação
 
-<h3 align="center">
-  Estudante de Análise e Desenvolvimento de Sistemas | Desenvolvedor em formação
-</h3>
+Sou estudante de **Análise e Desenvolvimento de Sistemas (ADS)** e estou construindo minha trajetória na área de tecnologia.
 
-<p align="center">
-  💻 Apaixonado por tecnologia e desenvolvimento de software
-</p>
-
-<p align="center">
- Brasil
-</p>
+Atualmente, estudo desenvolvimento web e busco evoluir minhas habilidades por meio de projetos práticos, aprendizado contínuo e novos desafios.
 
 ---
 
-## 👨‍💻 Sobre mim
+### 🚀 Tecnologias e ferramentas
 
----
-
-## 🚀 Tecnologias e ferramentas
-
----
-
-## 📚 Atualmente estudando
-
-- Lógica de programação
+- HTML5
+- CSS3
 - JavaScript
-- Desenvolvimento Web
 - Git e GitHub
-- Análise e Desenvolvimento de Sistemas
-
-## 🎯 Objetivos
+- Visual Studio Code
 
 ---
 
-## 💻 Meus projetos
+### 💻 Meus projetos
 
-### 🧮 Calculadora
+**🌐 Portfólio pessoal**
 
-Calculadora desenvolvida com HTML, CSS e JavaScript.
+Meu espaço para apresentar minha trajetória, habilidades e projetos desenvolvidos.
 
-- Operações matemáticas.
-- Histórico das operações.
-- Suporte ao teclado.
-- Interface responsiva.
+- [Acessar portfólio](https://s4mueldev.github.io/portfolio/)
+- [Repositório no GitHub](https://github.com/s4mueldev/portfolio)
 
-🔗 [Acessar projeto online](https://s4mueldev.github.io/calculadora/)
+**🧮 Calculadora Web**
 
-📂 [Ver código-fonte](https://github.com/s4mueldev/calculadora)
+Calculadora desenvolvida com HTML, CSS e JavaScript, com operações matemáticas, suporte ao teclado e histórico de cálculos.
 
-### 🌐 Portfólio pessoal
+- [Acessar projeto](https://s4mueldev.github.io/calculadora/)
+- [Repositório no GitHub](https://github.com/s4mueldev/calculadora)
 
-Projeto desenvolvido para apresentar minha trajetória, meus conhecimentos e meus projetos na área de tecnologia.
+---
 
+### 🎯 Objetivo
 
-- Desenvolver projetos práticos.
-- Aprimorar minhas habilidades em programação.
-- Aprender novas tecnologias.
-- Conquistar minha primeira oportunidade na área de TI.
+Conquistar minha primeira oportunidade profissional na área de tecnologia, continuar desenvolvendo minhas habilidades e transformar conhecimento em projetos reais.
 
+---
 
-<p align="left">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-</p>
+### 📫 Contato
 
-
-Sou estudante de Análise e Desenvolvimento de Sistemas e estou construindo minha jornada na área de tecnologia.
-
-Atualmente, estou focado em aprender desenvolvimento web, aprimorar minha lógica de programação e desenvolver projetos práticos.
-
-Acredito que a melhor maneira de evoluir é aprender, praticar e construir.
+- [LinkedIn](https://www.linkedin.com/in/tiago-samuel-dev)
+- E-mail: TiagoSamuel.Contato@gmail.com
